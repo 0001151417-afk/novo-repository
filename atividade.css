@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background-color: #e6f2ff;
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #0077ff;
+  color: white;
+  text-align: center;
+  padding: 30px 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+nav {
+  background-color: #0099ff;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 12px 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #003366;
+}
+
+main {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+h2 {
+  color: #0059b3;
+  margin-bottom: 10px;
+  border-left: 5px solid #0077ff;
+  padding-left: 10px;
+}
+
+.musica-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  background: #f0f8ff;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.musica-item img {
+  width: 130px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.galeria img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  text-align: center;
+  background-color: #0077ff;
+  color: white;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+  .video-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh; 
+ 
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.video-container iframe {
+  width: 500px;   
+  height: 300px;  
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+ 
+table {
+  width: 80%;              
+  max-width: 1200px;       
+  border-collapse: collapse;
+  margin: 50px auto;       
+  background: #e6f3ff;
+  border: 4px solid #164170; 
+  overflow: hidden;
+}
+
+table th, table td {
+    padding: 15px 20px;
+  text-align: left;
+  border: 2px solid #0faad1;
+
+}
+  
+
+table thead {
+  background-color: #26d4fff5;
+  color: white;
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #cfe8ff;
+}
+
+table tbody tr:nth-child(odd) {
+  background-color: #e6f3ff;
+}
+
+table tbody tr:hover {
+  background-color: #b3d9ff;
+  transition: 0.3s;
+}
+
+
